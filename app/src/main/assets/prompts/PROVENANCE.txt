@@ -1,0 +1,2 @@
+https://github.com/f/prompts.chat
+Original CSV SHA256: 9b7455c88e57be7102a12892fb230207257d5fbcdeab9d3718fd08e6ccbce3fe

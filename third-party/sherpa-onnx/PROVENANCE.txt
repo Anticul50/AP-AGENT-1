@@ -1,0 +1,33 @@
+Source: https://github.com/k2-fsa/sherpa-onnx
+User supplied master ZIP; commit unknown.
+SHA256: dadfc7c9b08f3be00998301e85b50080db3f8a502ee3c1b1a49760789b155242
+Original Kotlin files copied unchanged:
+sherpa-onnx-master/sherpa-onnx/kotlin-api/AlignmentInterval.kt
+sherpa-onnx-master/sherpa-onnx/kotlin-api/AlignmentTier.kt
+sherpa-onnx-master/sherpa-onnx/kotlin-api/AudioTagging.kt
+sherpa-onnx-master/sherpa-onnx/kotlin-api/DenoisedAudio.kt
+sherpa-onnx-master/sherpa-onnx/kotlin-api/FeatureConfig.kt
+sherpa-onnx-master/sherpa-onnx/kotlin-api/ForcedAligner.kt
+sherpa-onnx-master/sherpa-onnx/kotlin-api/ForcedAlignerConfig.kt
+sherpa-onnx-master/sherpa-onnx/kotlin-api/ForcedAlignmentOptions.kt
+sherpa-onnx-master/sherpa-onnx/kotlin-api/ForcedAlignmentResult.kt
+sherpa-onnx-master/sherpa-onnx/kotlin-api/HomophoneReplacerConfig.kt
+sherpa-onnx-master/sherpa-onnx/kotlin-api/KeywordSpotter.kt
+sherpa-onnx-master/sherpa-onnx/kotlin-api/OfflineDiacritization.kt
+sherpa-onnx-master/sherpa-onnx/kotlin-api/OfflinePunctuation.kt
+sherpa-onnx-master/sherpa-onnx/kotlin-api/OfflineRecognizer.kt
+sherpa-onnx-master/sherpa-onnx/kotlin-api/OfflineSpeakerDiarization.kt
+sherpa-onnx-master/sherpa-onnx/kotlin-api/OfflineSpeechDenoiser.kt
+sherpa-onnx-master/sherpa-onnx/kotlin-api/OfflineStream.kt
+sherpa-onnx-master/sherpa-onnx/kotlin-api/OnlinePunctuation.kt
+sherpa-onnx-master/sherpa-onnx/kotlin-api/OnlineRecognizer.kt
+sherpa-onnx-master/sherpa-onnx/kotlin-api/OnlineSpeechDenoiser.kt
+sherpa-onnx-master/sherpa-onnx/kotlin-api/OnlineStream.kt
+sherpa-onnx-master/sherpa-onnx/kotlin-api/QnnConfig.kt
+sherpa-onnx-master/sherpa-onnx/kotlin-api/Speaker.kt
+sherpa-onnx-master/sherpa-onnx/kotlin-api/SpeakerEmbeddingExtractorConfig.kt
+sherpa-onnx-master/sherpa-onnx/kotlin-api/SpokenLanguageIdentification.kt
+sherpa-onnx-master/sherpa-onnx/kotlin-api/Tts.kt
+sherpa-onnx-master/sherpa-onnx/kotlin-api/Vad.kt
+sherpa-onnx-master/sherpa-onnx/kotlin-api/VersionInfo.kt
+sherpa-onnx-master/sherpa-onnx/kotlin-api/WaveReader.kt
